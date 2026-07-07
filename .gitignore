@@ -1,0 +1,28 @@
+# Licensed dataset - do not redistribute per Violence Project terms
+Datasets/
+
+# Report reveals group authorship - keep out of public repo
+DSE501 Project Report.pdf
+
+# Superseded by Hypothesis_Testing_1-6.ipynb
+DSE_501Project.ipynb
+hypo 5 and 6.ipynb
+
+# Just duplicate chart images already in the report, no unique content
+firearms dataset visualization.docx
+
+# Mac system file
+.DS_Store
+
+# Jupyter checkpoint folders (created automatically when a notebook is opened locally)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache / virtual environments, in case scripts or envs get added later
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
